@@ -6,18 +6,15 @@ The Maven DU Plugin can be used to manage build lifecycle of JAIN SLEE 1.1 Deplo
 
 _Note: parameters and properties will be represented by its name between ${}. For instance, the parameter X, when referred, will be through ${X}_
 
-
 ## Quick Start
-
 
 To add the plugin to Maven build lifecycle simply add, to the top level <build /> element, the following XML:
 
- 
-
+```
     <plugin>  
       <groupId>org.mobicents.tools</groupId>  
       <artifactId>maven-du-plugin</artifactId>  
-      <version>2.0.0.FINAL</version>  
+      <version>3.0.0.FINAL</version>  
       <executions>  
         <execution>  
           <goals>  
@@ -28,36 +25,18 @@ To add the plugin to Maven build lifecycle simply add, to the top level <build /
         </execution>  
       </executions>  
     </plugin>  
-
- 
-
- 
+```
 
 This will tell Maven to execute all the goals provided by the plugin, in the default phases of its build lifecycle. Note that it's not mandatory to use all these goals, for instance it is expected that many usages don't declare the generate-ant-managent-script. 
-
- 
-
 To build the Deployable Unit jar, and install it in the local Maven repository, simply execute the command:
-
- 
 
 mvn install
 
- 
-
- 
-
 The resulting jar will be created in the target directory.
-
- 
-
 Also, with no custom plugin configuration, upon execution, there are a few assumptions:
 
- 
-
-    the SLEE component jars, to be added to the DU jar, are all dependencies declared in the pom, and by its parent.
-    the SLEE Service XML descriptors, to be added to the DU jar, are all XML files in the src/main/resources/services directory
-
+1. the SLEE component jars, to be added to the DU jar, are all dependencies declared in the pom, and by its parent.
+2. the SLEE Service XML descriptors, to be added to the DU jar, are all XML files in the src/main/resources/services directory
  
 
 The resulting DU jar will contain the SLEE component jars in the jars directory, and the service XML descriptors in the services directory.
