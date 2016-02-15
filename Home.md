@@ -139,4 +139,4 @@ Managing DU jars deployed in Mobicents JAIN SLEE can be done with a simple file 
 ## Frequent Asked Questions
 
 * **Is the plugin compatible with M2Eclipse Plugin?** Yes, but you need to turn off Workspace Resolution or Resolve Workspace Dependencies when creating or importing the project. It is also recommended to use an external installation of Maven since the one embedded in M2Eclipse is quite different than the usual apache binaries.
-* **Some jars, which are dependencies declared in the pom's parent, are bundled in the DU jar, how to avoid that?** There are several configuration parameters, which can be used by the copy-dependencies goal, to exclude one or more dependencies. See the maven-dependency-plugin site for details and examples.
+* **Some jars, which are dependencies declared in the pom's parent, are bundled in the DU jar, how to avoid that?** There are several configuration parameters, which can be used by the copy-dependencies goal, to exclude one or more dependencies. See the [maven-dependency-plugin site](http://maven.apache.org/plugins/maven-dependency-plugin/copy-dependencies-mojo.html) for details and examples.
