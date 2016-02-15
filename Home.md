@@ -47,7 +47,7 @@ The resulting DU jar will contain the SLEE component jars in the jars directory,
 ## Plugin Goals
 ### copy-dependencies
 
-The copy-dependencies goal is in fact provided by the standard Maven Dependency Plugin (maven-dependency-plugin), the Mobicents plugin simply exposes it, changing its default configuration to be consistent with the usage of other Mobicents plugin goals:
+The copy-dependencies goal is in fact provided by the standard [Maven Dependency Plugin (maven-dependency-plugin)](http://maven.apache.org/plugins/maven-dependency-plugin/index.html), the Mobicents plugin simply exposes it, changing its default configuration to be consistent with the usage of other Mobicents plugin goals:
 
 * the outputDirectory parameter, which defines where the dependencies are copied to, is set to ${project.build.outputDirectory}/jars
 * the excludeTransitive parameter, which defines whether dependencies of dependencies should be copied too, is set to true.
